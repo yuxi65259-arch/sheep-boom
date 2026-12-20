@@ -1,14 +1,16 @@
 # 飞羊大作战
 
-[点击游玩](https://yuxi65259-arch.github.io/sheep-boom/)　·　[160 关攻略](https://yuxi65259-arch.github.io/sheep-boom/guide.html)
+[点击游玩](https://yuxi65259-arch.github.io/sheep-boom/)　·　[手机小文件入口](https://yuxi65259-arch.github.io/sheep-boom/lite.html)　·　[160 关攻略](https://yuxi65259-arch.github.io/sheep-boom/guide.html)
 
 ![飞羊与浣熊](./assets/hero.webp)
 
 羊毛节前夜，浣熊团偷走了村里的羊毛。选一只羊，拖动蓄力，松开后再点一下发动技能。打断承重柱、滚落木桶，也能击倒躲在屋内的浣熊。
 
 - 八个主题世界，160 关，十二只飞羊和八场首领战。
-- 主菜单「挑战」提供每日、无尽和关卡编辑器。
+- 主菜单「挑战」提供每日、无尽、关卡编辑器和悬赏拖尾。点击战斗页右上方的徽章可看本关目标。
 - 手机建议横屏。电脑可按 H 看战术、F 放技能、空格暂停、R 重试。
 - 进度保存在浏览器本地。换设备前请从设置复制存档码。自制关卡和声音设置仅在本机保存。
+
+第 4 关开始，主线只比三星多一发。金盾护板能拦住爆风，冻脆后再攻更有效。悬赏另算，不影响主线星级。
 
 本站托管静态网页。引擎使用 [Matter.js 0.20.0](./LICENSE-Matter.txt)，音频由 Web Audio 在本机生成。游玩时无需账户、付费或 API 密钥。
