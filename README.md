@@ -1,12 +1,15 @@
 # 飞羊大作战
 
-[点击游玩](https://yuxi65259-arch.github.io/sheep-boom/?v=wide)　·　[手机小文件入口](https://yuxi65259-arch.github.io/sheep-boom/lite.html?v=wide)　·　[160 关攻略](https://yuxi65259-arch.github.io/sheep-boom/guide.html?v=wide)
+[点击游玩](https://yuxi65259-arch.github.io/sheep-boom/?v=siege)　·　[手机小文件入口](https://yuxi65259-arch.github.io/sheep-boom/lite.html?v=siege)　·　[160 关攻略](https://yuxi65259-arch.github.io/sheep-boom/guide.html?v=siege)
 
 ![飞羊与浣熊](./assets/hero.webp)
 
 羊毛节前夜，浣熊团偷走了村里的羊毛。选一只羊，拖动蓄力，松开后再点一下发动技能。打断承重柱、滚落木桶，也能击倒躲在屋内的浣熊。
 
 - 八个主题世界，160 关，十二只飞羊和八场首领战。
+- 第 2 关学习开红锁，第 3 关学习收风铃。第 4 关起，需要赶走浣熊、打开所有红锁并收齐风铃。点击左上角查看进度。
+- 用飞羊撞上挂锁的构件、拆掉它或让它砸落，都能开锁。让飞羊穿过青色风铃的虚线圈收铃。遇到蓝盾关，先穿过任一风铃破盾，本发可接着进攻。
+- 从第 4 关起，辣椒羊和爆米花羊释放技能后各自冷却一发，可以换羊接力或继续普通撞击。
 - 主菜单「挑战」提供每日、无尽、关卡编辑器和悬赏拖尾。点击战斗页右上方的徽章可看本关目标。
 - 手机竖屏时游戏会在页面内自动旋转，把手机向左横放即可。电脑可按 H 看战术、F 放技能、空格暂停、R 重试。
 - 进度保存在浏览器本地。换设备前请从设置复制存档码。自制关卡和声音设置仅在本机保存。
