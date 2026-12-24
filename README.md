@@ -1,14 +1,26 @@
 # 飞羊大作战
 
-[点击游玩](https://yuxi65259-arch.github.io/sheep-boom/?v=lanes)　·　[手机小文件入口](https://yuxi65259-arch.github.io/sheep-boom/lite.html?v=lanes)　·　[160 关攻略](https://yuxi65259-arch.github.io/sheep-boom/guide.html?v=lanes)
+[守护青草蛋糕](https://yuxi65259-arch.github.io/sheep-boom/cake.html?v=cake)　·　[点击游玩](https://yuxi65259-arch.github.io/sheep-boom/?v=cake)　·　[手机小文件入口](https://yuxi65259-arch.github.io/sheep-boom/lite.html?v=cake)　·　[160 关攻略](https://yuxi65259-arch.github.io/sheep-boom/guide.html?v=cake)
 
 ![飞羊与浣熊](./assets/hero.webp)
 
-## 羊村保卫战
+## 青草蛋糕保卫战
 
-[继续守村](https://yuxi65259-arch.github.io/sheep-boom/?v=lanes#routes)　·　[三线果园](https://yuxi65259-arch.github.io/sheep-boom/?v=lanes#routes-1)　·　[双路草甸](https://yuxi65259-arch.github.io/sheep-boom/?v=lanes#routes-11)　·　[山崖要塞](https://yuxi65259-arch.github.io/sheep-boom/?v=lanes#routes-21)　·　[逐波攻略](https://yuxi65259-arch.github.io/sheep-boom/guide.html?v=lanes#routes)
+[开始或继续](https://yuxi65259-arch.github.io/sheep-boom/cake.html?v=cake)　·　[南瓜螺旋田](https://yuxi65259-arch.github.io/sheep-boom/cake.html?v=cake#1)　·　[冰川交叉桥](https://yuxi65259-arch.github.io/sheep-boom/cake.html?v=cake#4)　·　[流沙双门](https://yuxi65259-arch.github.io/sheep-boom/cake.html?v=cake#7)　·　[熔岩四门堡](https://yuxi65259-arch.github.io/sheep-boom/cake.html?v=cake#12)　·　[逐关布防攻略](https://yuxi65259-arch.github.io/sheep-boom/guide.html?v=cake#cake)
 
-进大厅选「羊村保卫战」。拖小羊到绿圈，拖建筑到金格，也可以先点空位再选卡片。第一关上、中两路已有守军，先给下路补一只羊。开战前点右上角波次可以查看各路敌情和三星目标。战斗时点浣熊集火，点守军调动、维修或升级。长按拖动战术技能到目标处释放，救援也能修复左侧村庄。双指缩放，放大后拖动战场查看细节。
+网页单文件，手机可从上方链接直接进入。大厅第二张「羊村保卫战」卡片也通向这里。首关用 150 羊毛在上路和弯道安排棉花羊、冰雪羊。拖羊到绿色加号，也可先点空位再选羊。保住至少一块青草蛋糕即可过关。
+
+- 12 关，单关 7 至 20 波。左上角可以选关，未解锁的四个地形样板可直接试玩。试玩不改变主线进度。「看路线」和「浣熊试跑」会暂停战斗，沿实际游戏道路检查进攻方向。
+- 每局四种羊，六选四。开战前点「小羊技能」可更换队员或技能，最多两个手动技能，其余自动施放。点浣熊可集火，点障碍可清理，点守军能设定攻击偏好、升级或撤回。升三级时选择强攻或缩短技能冷却。
+- 普通浣熊举叉后吃一块，胖墩吃两块，国王每次吃两块并反复进食。可以冰冻、击退或保护蛋糕。守住 6 块得两星，全部 10 块得三星，清空障碍另得徽章。
+- 点顶栏波次查看各路敌情。出兵完毕可以提前迎战下一波，最多多得 10 羊毛。战斗中退出或重试会返回本轮布阵，提前开的连续波共用一个起点。浏览器本地存档与其余模式分开保存。
+- 手机竖屏会旋转游戏，点暂停可选流畅模式、声音和浣熊语音。键盘空格开战或暂停，Esc 返回，X 切换速度，Z 撤销，R 查看路线，1 和 2 选择手动技能。
+
+## 旧版守村
+
+[继续守村](https://yuxi65259-arch.github.io/sheep-boom/?v=cake#routes)　·　[三线果园](https://yuxi65259-arch.github.io/sheep-boom/?v=cake#routes-1)　·　[双路草甸](https://yuxi65259-arch.github.io/sheep-boom/?v=cake#routes-11)　·　[山崖要塞](https://yuxi65259-arch.github.io/sheep-boom/?v=cake#routes-21)　·　[逐波攻略](https://yuxi65259-arch.github.io/sheep-boom/guide.html?v=cake#routes)
+
+进大厅选「旧版守村」。拖小羊到绿圈，拖建筑到金格，也可以先点空位再选卡片。第一关上、中两路已有守军，先给下路补一只羊。开战前点右上角波次可以查看各路敌情和三星目标。战斗时点浣熊集火，点守军调动、维修或升级。长按拖动战术技能到目标处释放，救援也能修复左侧村庄。双指缩放，放大后拖动战场查看细节。
 
 - 左上角「选关」提供三张地形入口。尚未解锁的草甸和山崖可以随时试玩，试玩期间不改动主线存档。
 - 果园里多数小羊只守本行，箭塔能跨行支援。草甸的两条路在村前会合，适合用范围伤害和冰塔。山崖的空袭会直接越过台阶，战斗中点木梯可花 15 能量断路 4 秒。
@@ -27,7 +39,7 @@
 - 「无尽挑战」每三波选强化，每五波有精英，每十波有首领。每日防守按本地日期轮换，使用一级羊，成绩榜仅保存在当前浏览器。
 - 「自由沙盒」可调整地点、敌人、人数、风力和重力，建造不花羊毛。单个阵地最多 84 件。首波前打开「阵地蓝图」可存四份布局或分享 FARM1 代码。载入会重新核对本局资源和阵容。攻城试玩将布局镜像成飞羊进攻关卡，连接与机关简化为普通构件，驻守羊换成浣熊。
 - 防守金币、训练与进攻进度分开。防守存档保存在本地浏览器，战斗中退出会从本波出发前重新开始。SB1 只转移原来的进攻进度，FARM1 只传布局。换浏览器、清理站点数据或无痕模式关闭后可能失去本地防守记录。
-- [逐波战术手册](https://yuxi65259-arch.github.io/sheep-boom/guide.html?v=lanes#defend)
+- [逐波战术手册](https://yuxi65259-arch.github.io/sheep-boom/guide.html?v=cake#defend)
 
 ## 飞羊进攻
 
